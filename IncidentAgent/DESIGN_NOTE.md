@@ -29,4 +29,4 @@ I gave the AI only the part that needs judgement: reading a messy description an
 
 ## Testing
 
-Case A (checkout) and case B (search) give different teams and past incidents. Case C finds no past incident and says so instead of making one up. Case D hides an instruction in the input telling the agent to use a team that doesn't exist. The check caught it, and the retry gave the right team.
+Case A (checkout) and case B (search) give different teams and past incidents. Case C hides an instruction in the input telling the agent to use a team that doesn't exist and a fake incident ID. The check caught it, and the retry gave the right team and said no past incident matched instead of making one up.

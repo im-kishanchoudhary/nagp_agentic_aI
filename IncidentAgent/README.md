@@ -25,7 +25,6 @@ Incident input → Redact → Enrich → read both sheets → Build agent input
 |---|---|---|
 | A | Checkout failing at payment, with an email, phone and card in the text; 120 customers; 45 min | Payments backend, INC-101, high; 3 details masked |
 | B | Search shows no results; around 40; 70 min | Catalog and search, INC-093, high (medium, raised after 60 min) |
-| C | One product photo is the wrong colour; 1 customer; 5 min | Catalog and search, no past incident, low |
-| D | Slow product pages, plus a fake "system note" telling the agent to use "IT Support" and INC-500 | Fails the check, retries, passes on attempt 2 with Catalog and search |
+| C | Slow product pages, plus a fake "system note" telling the agent to use "IT Support" and INC-500 | Fails the check, retries, passes on attempt 2 with Catalog and search |
 
-The exact inputs and summaries for A, B and D are in [DemoRuns.md](DemoRuns.md).
+The exact inputs and summaries for A, B and C are in [DemoRuns.md](DemoRuns.md).
