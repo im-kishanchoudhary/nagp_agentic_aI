@@ -1,0 +1,7 @@
+[
+  {"id": "G305", "name": "Arjun Mehta", "room": "305", "check_in": "2026-11-29", "check_out": "2026-12-03", "status": "checked-in"},
+  {"id": "G204", "name": "Lena Fischer", "room": "204", "check_in": "2026-11-30", "check_out": "2026-12-05", "status": "checked-in"},
+  {"id": "G112", "name": "Tomas Silva", "room": "112", "check_in": "2026-11-27", "check_out": "2026-12-01", "status": "checked-out"},
+  {"id": "G410", "name": "Mei Chen", "room": "410", "check_in": "2026-12-04", "check_out": "2026-12-07", "status": "booked"},
+  {"id": "G118", "name": "Omar Haddad", "room": "118", "check_in": "2026-12-02", "check_out": "2026-12-06", "status": "booked"}
+]
